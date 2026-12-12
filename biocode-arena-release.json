@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "f8cc478a8174e878bc0eaa261abc029e9e48b903be99b3f070b5cfcaf9ff54a4",
+  "bench": "binning",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.175.0",
+    "context": "none",
+    "development_id": "20261212T121626216007_binning_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "85afacbe1664fef248f2da72de0c13a94bf044943a97e965fe7837e3e7f4ee21",
+    "mode": "agent",
+    "model": "gpt-6.2-sol",
+    "prompt_sha256": "2a6bdeae7704d2c631f17e8c0dc5ac67dc4a7dc9721a37346c06522b41107f81",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "Narrows Binning"
+}
